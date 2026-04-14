@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listado de Pacientes</title>
+    <link rel="stylesheet" href="pacientes.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Listado general de pacientes</h1>
+        <p class="subtitulo">
+            Esta página permite consultar todos los pacientes registrados en la base de datos.
+        </p>
+
+        <div class="acciones">
+            <button id="btnCargar">Cargar pacientes</button>
+        </div>
+
+        <div id="mensaje" class="mensaje">
+            Presiona el botón para consultar los datos.
+        </div>
+
+        <div class="tabla-contenedor">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>RUN</th>
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                        <th>Fecha de nacimiento</th>
+                        <th>Correo</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaPacientes">
+                    <tr>
+                        <td colspan="6" class="sin-datos">Aún no se han cargado pacientes.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="pacientes.js"></script>
+</body>
+</html>
